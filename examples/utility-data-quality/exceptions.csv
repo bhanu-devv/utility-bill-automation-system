@@ -1,6 +1,0 @@
-meter,bill,issue,detail
-SIM-101,B002,duplicate_period,2026-11-01 to 2026-11-03
-SIM-101,B003,gap,1 day(s)
-SIM-101,B003,usage_variance,10 kWh
-SIM-101,B004,overlap,1 day(s)
-SIM-101,B004,missing_meter_readings,1 day(s)
